@@ -1,0 +1,11 @@
+Causa: implementar campañas de reciclaje y cudado del entorno  
+id: 1
+titulo: campaña ambiental 
+descripcion: se solicita crear campañas para el aprendizaje y cuidado del medio ambiente y el espacio publico 
+fecha: 14/07/2026
+
+Apoyo: apoyo esta idea de educacion y cuidado ambiental 
+id: 1
+causa_id: 1
+nombre: alejandro bernal 
+fecha: 15/07/2026

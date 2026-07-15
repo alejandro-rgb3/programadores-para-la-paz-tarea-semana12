@@ -1,0 +1,3 @@
+Qué evento activa la automatización: nuevo mensage registrado y guardado 
+Qué mensaje se envía: nueva causa creada en la plataforma 
+Qué información no debe enviarse por seguridad: cedula, telefono, direccion, contraseñas o informacion cencible 

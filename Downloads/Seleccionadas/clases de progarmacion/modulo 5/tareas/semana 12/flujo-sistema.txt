@@ -1,0 +1,5 @@
+1. un ciudadano ingresa a una plataforma para crear un peticion 
+2. el sistema guarda la peticion en una base de datos 
+3. otros ciudadanos pueden ver y apoyar 
+4. todos los numeros de apoyos quedan registrados 
+cuando la peticion alcanza ek obgetivo se almacenara en in PDF con los resultados 
